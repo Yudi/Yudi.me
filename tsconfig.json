@@ -1,6 +1,6 @@
 {
   "extends": "astro/tsconfigs/strictest",
   "include": [
-    "./worker-configuration.d.ts"
+    "./.cloudflare/types/index.d.ts"
   ]
 }

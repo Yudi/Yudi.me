@@ -23,4 +23,5 @@ pnpm-debug.log*
 .idea/
 
 src/env.d.ts
+.cloudflare/
 .wrangler/
